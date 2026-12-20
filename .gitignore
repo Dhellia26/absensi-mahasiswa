@@ -1,0 +1,17 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+client_secret*.json
+
+# Logs and temporary files
+*.log
+*.tmp
